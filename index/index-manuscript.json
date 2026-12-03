@@ -1,5 +1,5 @@
 {
-  "generated": "2026-11-17T13:09:00.122Z",
+  "generated": "2026-12-03T11:03:41.018Z",
   "type": "manuscript",
   "records": [
     {
@@ -8405,6 +8405,22 @@
         "The Lessons for the Sunday, Feasts and Commemorations of the whole year from the Epistles of S. Paul."
       ],
       "file": "data/manuscripts/711.xml"
+    },
+    {
+      "id": "712",
+      "uri": "https://biblia-arabica.com/manuscript/712",
+      "headword": "Saint Catherine Monastery Ar. 3",
+      "altNames": [
+        "Yūsuf ibn Sibāṭ al-Āmidī al-Suryānī",
+        "Literary Introduction",
+        "Genesis (Bereshit)",
+        "Exodus (Shemot)",
+        "Leviticus (Wayiqra)",
+        "Numbers (Bemidbar)",
+        "Deuteronomy (Devarim)",
+        "Joshua"
+      ],
+      "file": "data/manuscripts/712.xml"
     }
   ]
 }
