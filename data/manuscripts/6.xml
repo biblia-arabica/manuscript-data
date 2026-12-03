@@ -62,6 +62,7 @@
                                     <change who="#nfaqsh" when="2026-11-12"/>
                                     <change who="#nfaqsh" when="2026-11-13"/>
                                     <change who="#nfaqsh" when="2026-11-17"/>
+                                    <change who="#nfaqsh" when="2026-12-03"/>
                                 </revisionDesc>
                             </teiHeader>
                             <text>
@@ -72,7 +73,7 @@
                                                 <country>مصر</country>
                                                 <settlement>Sinai</settlement>
                                                 <repository>Saint Catherine</repository>
-                                                <collection>عهد قديم</collection>
+                                                <collection>arabic</collection>
                                                 <idno>2</idno>
                                                 <altIdentifier>
                                                     <idno>Arabic 2</idno>
@@ -133,7 +134,7 @@
                                                         <quote>فهذه الوصايا والسنن والقضايا التي اوصا الله على يدى موسى (ورقة ٢١٦ أ) لبني اسرايل في عربات ماو على الاردن مقابل اريحا ، كمل السفر الرابع من التوراه بعون الله.</quote>
                                                     </explicit>
                                                 </msItem>
-                                                <msItem xml:id="msitem-5">
+                                                <msItem xml:id="msitem-5" class="bible">
                                                     <locus from="216 v" to="246 v"/>
                                                     <title ref="https://biblia-arabica.com/work/5">Deuteronomy (Devarim)</title>
                                                     <textLang mainLang="ar"/>
@@ -147,6 +148,7 @@
                                                 <msItem xml:id="msitem-6">
                                                     <locus from="247 r" to="266 v"/>
                                                     <title>Daniel ، وفقاً للترجمة السبعينية، ويلحق به قصة الوحش والتنين وهي غير كاملة</title>
+                                                    <textLang mainLang="ar"/>
                                                     <incipit>
                                                         <quote>بسم الله الرحمن الرحيم - هذه نبوة دانيل النبي المبارك- في ثلثه سنين من ملك يواقيم ملك يهوذا اقبل بخت ناصر ملك بابل الى اورشلم</quote>
                                                     </incipit>
@@ -185,7 +187,7 @@
                                                         </condition>
                                                     </supportDesc>
                                                     <layoutDesc>
-                                                        <layout writtenLines="15023" xml:id="layout-1">
+                                                        <layout writtenLines="16- 23" xml:id="layout-1">
                                                             <dimensions type="written">
                                                                 <height unit="mm">27cm</height>
                                                                 <width unit="mm">16 cm</width>
@@ -195,9 +197,9 @@
                                                 </objectDesc>
                                                 <handDesc>
                                                     <summary xml:lang="ar">
-                                                        <p>خط وسط بين الكوفي والنسخ القديم - العناوين ورءوس الموضوعات بالمداد الأحمر</p>
+                                                        <p>The text is written in a script intermediate between Kufic and early Naskh. Titles and section headings are written in red ink.</p>
                                                     </summary>
-                                                    <handNote medium="black" xml:id="hand-1">
+                                                    <handNote medium="mixed" xml:id="hand-1">
                                                         <persName>2</persName>
                                                         <placeName>Damascus</placeName>
                                                     </handNote>
@@ -238,7 +240,7 @@
                                                         </item>
                                                         <item xml:id="addition-5">
                                                             <objectType>Certificates of endowment</objectType>
-                                                            <locus from="١ v"/>
+                                                            <locus from="1 v"/>
                                                             <quote type="transcription">
                                                                 <p>يقول الخاطى صلمون المسما اسقف جبل الله المقدس طورسينا المعروف با الطورس المقدس اني اشترات هذا المصحف من دمشق من رجل الموصع وبدراهمه وحبسته على طورسينا حرسه الله</p>
                                                             </quote>
@@ -248,7 +250,7 @@
                                                 <bindingDesc>
                                                     <binding>
                                                         <decoNote>
-                                                            <material>Wood</material>
+                                                            <material>Leather</material>
                                                             <note>
                                                                 <p>A wooden binding covered with brown leather; the left side of the cover is missing.</p>
                                                             </note>
