@@ -60,6 +60,7 @@
                                     <change who="#nfaqsh" when="2026-10-30"/>
                                     <change who="#nfaqsh" when="2026-11-12"/>
                                     <change who="#nfaqsh" when="2026-11-13"/>
+                                    <change who="#nfaqsh" when="2026-12-03"/>
                                 </revisionDesc>
                             </teiHeader>
                             <text>
@@ -70,8 +71,8 @@
                                                 <country>مصر</country>
                                                 <settlement>Sinai</settlement>
                                                 <repository>Saint Catherine</repository>
-                                                <collection>عهد قديم</collection>
-                                                <idno>٤</idno>
+                                                <collection>Arabic</collection>
+                                                <idno>4</idno>
                                                 <altIdentifier>
                                                     <idno>Arabic 4</idno>
                                                 </altIdentifier>
