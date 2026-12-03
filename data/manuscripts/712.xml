@@ -1,0 +1,302 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="http://www.tei-c.org/release/xml/tei/custom/schema/relaxng/tei_ms.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<?xml-model href="http://www.tei-c.org/release/xml/tei/custom/schema/relaxng/tei_ms.rng" type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+    <teiHeader>
+        <fileDesc>
+            <titleStmt>
+                <title level="a" xml:lang="en">Sinai, St. Catherine’s Monastery, Arabic 3</title>
+                <title level="m" xml:lang="en">Biblia Arabica: Critical edition and comprehensive digital inventory of Arabic Old Testament manuscripts and their paratexts</title>
+                <sponsor ref="https://www.uni-muenchen.de">
+                    <orgName>Ludwig Maximilian University of Munich</orgName> (<orgName xml:lang="de">Ludwig-Maximilians-Universität München</orgName>) </sponsor>
+                    <sponsor ref="http://www.naher-osten.uni-muenchen.de">
+                        <orgName>Institute of Near and Middle Eastern Studies</orgName> (<orgName xml:lang="de">Institut für den Nahen und Mittleren Osten</orgName>) </sponsor>
+                        <sponsor ref="https://www.uni-frankfurt.de/">
+                            <orgName>Goethe University Frankfurt</orgName> (<orgName xml:lang="de">Goethe-Universität Frankfurt</orgName>) </sponsor>
+                            <sponsor ref="https://www.fb06.uni-frankfurt.de/42495474/Profil">
+                                <orgName>Protestant Theology, Religious Studies</orgName> (<orgName xml:lang="de">Fachbereich Ev. Theologie, Religionswissenschaft</orgName>) </sponsor>
+                                <funder ref="https://badw.de/en/the-academy.html">
+                                    <orgName>Bavarian Academy of Sciences and Humanities</orgName> (<orgName xml:lang="de">Bayerische Akademie der Wissenschaften</orgName>) </funder>
+                                    <funder ref="https://www.adwmainz.de/startseite.html">
+                                        <orgName>Academy of Sciences and Literature in Mainz</orgName> (<orgName xml:lang="de">Akademie der Wissenschaften und der Literatur | Mainz</orgName>) </funder>
+                                        <principal ref="#rvollandt">Ronny Vollandt</principal>
+                                        <principal ref="#ngibson">Nathan Gibson</principal>
+                                        <editor xml:id="rvollandt" role="general" ref="https://www.naher-osten.uni-muenchen.de/personen/professoren/ronny_vollandt/index.html http://orcid.org/0000-0002-1702-2981 https://viaf.org/viaf/309581349">Ronny Vollandt</editor>
+                                        <editor xml:id="ngibson" role="general" ref="https://www.fb06.uni-frankfurt.de/137634647/Prof__Dr__Nathan_P__Gibson? http://orcid.org/0000-0003-0786-8075 https://viaf.org/viaf/59147905242279092527">Nathan P. Gibson</editor>
+                                        <editor xml:id="lgzella" role="contributor" ref="https://www.naher-osten.uni-muenchen.de/personen/doktoranden/lea_gzella_rasche/index.html http://viaf.org/viaf/2912176725960924980001">Lea Gzella</editor>
+                                        <editor xml:id="hibrahim" role="contributor" ref="http://viaf.org/viaf/156150565763506252798 https://orcid.org/0000-0002-1667-9973">Habib Ibrahim</editor>
+                                        <editor xml:id="mmoliere" role="contributor" ref="https://www.naher-osten.uni-muenchen.de/personen/wiss_ma/maximilian_de_moliere/index.html https://orcid.org/0000-0002-2168-8655 http://viaf.org/viaf/65156495392717561393">Maximilian de Molière</editor>
+                                        <editor xml:id="ptarras" role="contributor" ref="https://www.naher-osten.uni-muenchen.de/personen/wiss_ma/peter-tarras/index.html https://orcid.org/0009-0009-1776-3171 http://viaf.org/viaf/37173908292419952891">Peter Tarras</editor>
+                                        <editor xml:id="vzaki" role="contributor" ref="https://www.naher-osten.uni-muenchen.de/personen/wiss_ma/vevian_zaki1/index.html https://orcid.org/0000-0002-5211-390X http://viaf.org/viaf/16162982578386061324">Vevian Zaki</editor>
+                                        <editor xml:id="ffrigo" role="contributor" ref="https://www.naher-osten.uni-muenchen.de/personen/doktorierende/filippo_frigo/index.html">Filippo Frigo</editor>
+                                        <editor xml:id="gdib" role="contributor" ref="">Georges Dib</editor>
+                                        <editor xml:id="nfaqsh" role="contributor" ref="">Nour Faqsh</editor>
+                                        <editor xml:id="nibrahimi" role="contributor" ref="https://www.naher-osten.uni-muenchen.de/personen/hilfskraefte/nargez_ibrahimi/index.html">Nargez Ibrahimi</editor>
+                                        <editor xml:id="tjuen" role="contributor" ref="">Teresa Juen</editor>
+                                        <editor xml:id="aradke" role="contributor" ref="">Antonia Radke</editor>
+                                        <editor xml:id="jthalmann" role="contributor" ref="https://www.naher-osten.uni-muenchen.de/personen/hilfskraefte/thalmann1/index.html">Jessica Thalmann</editor>
+                                        <editor xml:id="dzaynali" role="contributor" ref="">Darius Zaynali</editor>
+                                        <respStmt>
+                                            <resp>Srophé app design and development by</resp>
+                                            <name type="person" ref="http://syriaca.org/documentation/editors.xml#wsalesky">Winona Salesky</name>
+                                        </respStmt>
+                                    </titleStmt>
+                                    <publicationStmt>
+                                        <authority>
+                                            <ref target="https://biblia-arabica.com/">Biblia Arabica: Critical edition and comprehensive digital inventory of Arabic Old Testament manuscripts and their paratexts</ref>
+                                        </authority>
+                                        <idno type="URI">https://biblia-arabica.com/manuscript/712</idno>
+                                        <availability>
+                                            <licence target="http://creativecommons.org/licenses/by/3.0/">
+                                                <p>Distributed under a Creative Commons Attribution 4.0 International (CC BY 4.0) License.</p>
+                                            </licence>
+                                        </availability>
+                                    </publicationStmt>
+                                    <sourceDesc>
+                                        <p>Born digital.</p>
+                                    </sourceDesc>
+                                </fileDesc>
+                                <revisionDesc status="unpublished">
+                                    <change who="#nfaqsh" when="2026-12-03"/>
+                                </revisionDesc>
+                            </teiHeader>
+                            <text>
+                                <body>
+                                    <listBibl>
+                                        <msDesc>
+                                            <msIdentifier>
+                                                <country>ألمانيا</country>
+                                                <settlement>St Catherine’s Monastery</settlement>
+                                                <repository>Library of St Catherine’s Monastery, Mount Sinai</repository>
+                                                <collection>arabic</collection>
+                                                <idno>3</idno>
+                                                <altIdentifier>
+                                                    <idno>Arabic 3</idno>
+                                                </altIdentifier>
+                                                <msName>Saint Catherine Monastery Ar. 3</msName>
+                                                <geogName>
+                                                    <geo/>
+                                                </geogName>
+                                            </msIdentifier>
+                                            <msContents>
+                                                <summary>
+                                                    <p>Preface, contents table, Pentateuch, and Joshua.</p>
+                                                </summary>
+                                                <msItem xml:id="msitem-1" class="bible">
+                                                    <locus from="2V" to="23V"/>
+                                                    <title>Literary Introduction</title>
+                                                    <author>Yūsuf ibn Sibāṭ al-Āmidī al-Suryānī</author>
+                                                    <textLang mainLang="ar"/>
+                                                    <incipit>
+                                                        <quote>بسم الله الرحمن الرحيم نبتدي بعون الله تعالى بكتب كتاب التوراه الخمسة اسفار موسى الذي انزلها الله على موسى النبي ابن عمران باللسان السرياني الترجوم ونقلها السبعين شيخ من السرياني للعبراني  &quot; بالمداد الأحمر&quot;</quote>
+                                                    </incipit>
+                                                    <explicit>
+                                                        <quote>الاصحاح العشرين
+لما ذكر يشوع لبني اسراييل ما فعل الله معهم من العجايب واوصاهم وحذرهم علي عبادة الله ربهم وخبر موت يشوع ابن نون وخبر موت اليعازرا الحبر.
+تم فهرست سفر يشوع ابن نون خادم موسى النبي.</quote>
+                                                    </explicit>
+                                                </msItem>
+                                                <msItem xml:id="msitem-2">
+                                                    <locus from="24 v" to="104 r"/>
+                                                    <title ref="https://biblia-arabica.com/work/1">Genesis (Bereshit)</title>
+                                                    <incipit>
+                                                        <quote>البداية:
+بسم الله الخالق الأبدي  القديم الأزلي الملك العظيم  نبتدى بارادة الله سبحانه وتعالى بكتب كتاب التوراة تكوين الخلايق وهو السفر الأول من التوراة. في البدي خلق الله السموات والأرض وكانت غير محبوسة وغير منظوره خاوية غير محكمة وكانت الظلمة  غاشىة على وجه المياه .</quote>
+                                                    </incipit>
+                                                    <explicit>
+                                                        <quote>ان الله سيذكركم من هذه الأمور فارفعوا عظامي من هاهنا وخذوا معكم .فمات يوسف.وكان عمره مايه وعشره سنين.فحنطوه وجعلوه في تابوت .ودفنوه بأرض مصر والسلام.
+تم السفر الاول وهو سفر الخليقة. وبالله المستعان</quote>
+                                                    </explicit>
+                                                </msItem>
+                                                <msItem xml:id="msitem-3" class="bible">
+                                                    <locus from="104 v" to="165 r"/>
+                                                    <title ref="https://biblia-arabica.com/work/2">Exodus (Shemot)</title>
+                                                    <textLang mainLang="ar"/>
+                                                    <incipit>
+                                                        <quote>بسم الله الحي الخالق القديم الأزلي الأبدى السرمدى . هذا كتاب خروج بني اسراىيل من مصر  وخلاصهم .وهو السفر الثاني من التوراة . الاصحاح الأول لما امر فرعون الدايات ان يقتلوا كل ذكر يولد في بني اسراىيل وقصة ميلاد موسى ابن عمران. هولي اسماء بني اسراىىل الذين دخلوا مصر مع يعقوب كل رجل واهل بيته. روبيل.وشمعون. ويهوذا.وايساخرا وزبالون وبنيامين ودان  ونفتالى وجاد واشير.</quote>
+                                                    </incipit>
+                                                    <explicit>
+                                                        <quote>النهاية:
+من اجل ان غماماة الله كانت على قبة الزمان بالنخار يكون فيها النار في الليل عيان جميع بني اسراىيل وفي كل من تجلتهم والسلام. كمل السفر الثاني من التوراة وهو سفر خروج بني اسراىىل من مصر.ولمانح العطايا المجد والوقار والكرامة الى دهر الداهرين.</quote>
+                                                    </explicit>
+                                                </msItem>
+                                                <msItem xml:id="msitem-4" class="bible">
+                                                    <locus from="165 v" to="207 r"/>
+                                                    <title ref="https://biblia-arabica.com/work/3">Leviticus (Wayiqra)</title>
+                                                    <textLang mainLang="ar"/>
+                                                    <incipit>
+                                                        <quote>بسم الله الخالق الحي الناطق هذا السفر الثالث من التوراة وهو سفر الاحبار الاصحاح الاول في تقدمة القرابين من غنم وبقر.
+ودعا الله موسى من قبة الزمان وكلمه وقال له كلم بني اسراىيل وقل لهم . اينا رجل منكم اذا قرب قربانه للرب من الدواب والانعام فقربوا قربانكم من البقر والغنم .</quote>
+                                                    </incipit>
+                                                    <explicit>
+                                                        <quote>ولا يسال عن الصالح والطالح  ولا يبذله فانما هو وبدله طهر لله ولا يفدوا الوصايا التي امر الله موسى علي بني اسراىيل في طورسينا والسلام.</quote>
+                                                    </explicit>
+                                                </msItem>
+                                                <msItem xml:id="msitem-5" class="bible">
+                                                    <locus from="208 v" to="272 r"/>
+                                                    <title ref="https://biblia-arabica.com/work/4">Numbers (Bemidbar)</title>
+                                                    <incipit>
+                                                        <quote>ولمانح العطايا  المجد والوقار والكرامة الى دهر الداهرين. بسم الله الخالق الحي الناطق وهذا سفر الرابع من الوره وهو سفر الاعداد باسما بني اسراىيل الاصحاح الاول .تواليد الاسباط. وكلّم الله موسى في قبة الزمان في برّية سينا في اول يوم من السهر الثاني في السنة الثانية من خروج بني اسراىيل من  ارض مصر وقال له . احصي عدد روس جماعة بني اسرىيل كلهم.</quote>
+                                                    </incipit>
+                                                    <explicit>
+                                                        <quote>وكان من ميراثهن من سبط ابيهن نصيبا كثيرا هذه الوصايا والسنن والقضايا التي اوصا الله على يدّي موسى لبنى اسراىيل مواب  على نهر الأردن في مقابلة اريحا.
+تم السفر الرابع وهو سفر الاعداد  والمانح العطايا المجد والاكرام والتحية ،الوقار الى ابد الابدين</quote>
+                                                    </explicit>
+                                                </msItem>
+                                                <msItem xml:id="msitem-6" class="bible">
+                                                    <locus from="272 v" to="330 v"/>
+                                                    <title ref="https://biblia-arabica.com/work/5">Deuteronomy (Devarim)</title>
+                                                    <textLang mainLang="ar"/>
+                                                    <incipit>
+                                                        <quote>بسم الله الخالق الحي الناطق هذه السفر الختمس من التوراة وهو سفر الاستثناء الاصحاح الاول معاتبة موسى لبني اسراىيل والشيوخ على ما عملوا والوصايا التي امر الله بها في عبر الاردن. هذا القول الذي قاله موسى لبني اسراىيل كلهم وهم في عبّر نهر الاردن في الفقار في عربا مقابل بحر سوف.</quote>
+                                                    </incipit>
+                                                    <explicit>
+                                                        <quote>وبكل يد عزيزة قوية وجميع الايات العظيمات التي اوراهم وعمل ذلك موسى بحضرة بني اسرىيل والسلام . كمل كتاب الاستثنا وهو السفر الخامس من التوراة ولله المنة والشكر والمجد والعزة والوقار الى  الابد امين.</quote>
+                                                    </explicit>
+                                                </msItem>
+                                                <msItem xml:id="msitem-7" class="bible">
+                                                    <locus from="331 v" to="372 r"/>
+                                                    <title ref="https://biblia-arabica.com/work/6">Joshua</title>
+                                                    <textLang mainLang="ar"/>
+                                                    <incipit>
+                                                        <quote>بسم الله القديم الرحيم .نبتدي بعونه  الله سبحانه ن؛تب سفر يشوع ابن نون تلميد موسى وهو الثاني من الانبيا الكبار الاصحاح الاول الوحي الى يشوع ابن نون وذلك في سبعة ايام من شهر نيسان وخبر  الجواسيس الذي بعثهم يسوع  ل ( ) مدينه اريحا.
+من بعد وفاة موسى عبد الرب قال الله ليشوع ابن نون خادم موسى ان موسى عبدي قد توفي فقم الان وجز هذا الاردن انت وجميع هذا الشعب.</quote>
+                                                    </incipit>
+                                                    <explicit>
+                                                        <quote>وعبد بني اسراييل الهة الشعوب التي حولهم، فاسلمهم الرب في يدي جلعود ملك مواب (كذا) واستعبدهن مدة ثمان عشر سنة الى حين تولا القضاء حكم بني اسراييل-تم سفر يشوع ابن نون تلميذ موسى</quote>
+                                                    </explicit>
+                                                </msItem>
+                                            </msContents>
+                                            <physDesc>
+                                                <ab type="codicological-definition">
+                                                    <objectType rend="vertical-rectangle" style="codex">Single manuscript</objectType>
+                                                </ab>
+                                                <objectDesc>
+                                                    <supportDesc>
+                                                        <support>
+                                                            <material>Paper</material>
+                                                            <note xml:lang="ar">
+                                                                <p>Oiled paper.</p>
+                                                            </note>
+                                                        </support>
+                                                        <extent>
+                                                            <measure unit="folio">372</measure>
+                                                            <dimensions>
+                                                                <height unit="mm">17,5 x 25 cm</height>
+                                                                <width unit="mm">13,5 x 20 cm</width>
+                                                            </dimensions>
+                                                        </extent>
+                                                        <collation>
+                                                            <note xml:lang="ar"/>
+                                                        </collation>
+                                                    </supportDesc>
+                                                    <layoutDesc>
+                                                        <layout writtenLines="16" xml:id="layout-1">
+                                                            <dimensions type="written">
+                                                                <height unit="mm">251  mm</height>
+                                                                <width unit="mm">185</width>
+                                                            </dimensions>
+                                                        </layout>
+                                                    </layoutDesc>
+                                                </objectDesc>
+                                                <handDesc>
+                                                    <summary xml:lang="ar"/>
+                                                    <handNote medium="mixed" xml:id="hand-1">
+                                                        <note xml:lang="ar">
+                                                            <p>The manuscript is written in a well-executed Naskh hand, characteristic of the period, with carefully formed letters. Titles and section headings are written in red ink.</p>
+                                                        </note>
+                                                    </handNote>
+                                                </handDesc>
+                                                <decoDesc>
+                                                    <summary xml:lang="ar"/>
+                                                </decoDesc>
+                                                <additions>
+                                                    <list>
+                                                        <item xml:id="addition-1">
+                                                            <objectType>Colophon</objectType>
+                                                            <quote type="transcription" xml:lang="ar">
+                                                                <p>العزة لله هذه التوراة المباركة فسطرها سملوك ، سطّرها اقل عبيد الله واكثرهم خطايا الراجي غفران خطاياه ولكم الله لم يغفر وهو يسأل كل واقفا على هذه الأحرف أن يدعو له بالمغفرة وكلمن قال شي له اضعافه وذلك بتاريخ سابع عشرين كانون الاول من شهور سنة الف وتسعميه اربعه واربعين الموفق ثاني عشر شهر جماد الاخره سنة تسع وثبثيسن وثمانمايه احسن الله عاقبتها بمنه وكرمه </p>
+                                                                <p>ان شا الله والحمدلله رب العالمين </p>
+                                                                <p>مافي زمانك من ترجى مودته         ولا صديقا اذا خان الزمان وفا</p>
+                                                                <p>فعش وحيدا ولا تركن الى احد       فقد نصحتك فيما قلته وكفا </p>
+                                                                <p>وحسبنا الله ونعم الوكيل وعو خير ونعم الوكيل </p>
+                                                                <p/>
+                                                            </quote>
+                                                            <note>
+                                                                <p>In addition, three colophons written in Syriac and Greek appear on folios 272v and 273r.</p>
+                                                            </note>
+                                                        </item>
+                                                        <item xml:id="addition-2">
+                                                            <objectType>Note</objectType>
+                                                            <locus from="165 r"/>
+                                                            <quote type="transcription" xml:lang="ar">
+                                                                <p>اللهم انك اهل العفو والغفران ، سامح واغفر وارحم ، الغارق في لحج بحر الخطايا والذنوب ، الناسخ البايس المسكين ، يوسف بن سباط المدي وكلمن دعا له بالرحمة يرزق من الله رحمة يوم يطلب فيه الرحمة ، اللهم سامح وارحم من اتهم بنسخ هذا الكتاب السعيد وكذلك كل من له تعب فيه  بصلاة المختارين الأبرار المكرمين ساير الاتقيا ، اجمعين امين.</p>
+                                                            </quote>
+                                                        </item>
+                                                        <item xml:id="addition-3">
+                                                            <objectType>Note</objectType>
+                                                            <locus from="2 r"/>
+                                                            <quote type="transcription">
+                                                                <p>Place of Origin.</p>
+                                                                <p>صار من عوادى الزمان في نوبة الفقير الى الله تعالى عيسى بن سعيد الطبيب بمدينة الشام نفعه الله .</p>
+                                                            </quote>
+                                                        </item>
+                                                        <item xml:id="addition-5">
+                                                            <objectType>Proofreading note</objectType>
+                                                            <locus from="1 r"/>
+                                                            <quote type="transcription">
+                                                                <p>كتبت ملاحظة بقلم رصاص الخط مغاير لخط المخطوط ، مفادها:</p>
+                                                                <p>A pencil note, written in a hand distinct from the main scribal hand:</p>
+                                                                <p> نظر في هذه التواره الشريفه فضل الله ولد حن(ا....)  ادمشقي موطنا  والارثدكسي مذهبا حين حضر لهذا الدير المقدس صحبة قدس الاب الارشيمندريتي يورفيروس الروسي سنة ألف وثمانمايه وخمسين للتجسيد الالهي ويتضرع الى كل من قرا هذه الاسطر يطلب له ولوالديه من الرب الاله مغفرة  خطاياهم لكي يكون له نظير"</p>
+                                                            </quote>
+                                                        </item>
+                                                    </list>
+                                                </additions>
+                                                <bindingDesc>
+                                                    <binding>
+                                                        <decoNote>
+                                                            <objectType>Original</objectType>
+                                                            <material>Leather</material>
+                                                            <note>
+                                                                <p>Bound in brown leather, decorated with embossed patterns.</p>
+                                                            </note>
+                                                        </decoNote>
+                                                        <condition key="good"/>
+                                                    </binding>
+                                                </bindingDesc>
+                                                <musicNotation>
+                                                    <p/>
+                                                </musicNotation>
+                                                <sealDesc>
+                                                </sealDesc>
+                                            </physDesc>
+                                            <history>
+                                                <provenance>
+                                                    <date when="1358"/>
+                                                    <placeName>الشام</placeName>
+                                                    <locus from="330 r" to="331 v"/>
+                                                    <quote xml:lang="ar">
+                                                        <p> وكان الفراغ من كتابة هذا الكتاب المعظم الخمسة اسفار التوراخ الذي انرلها الله على موسى ابن عمران باللسان السرياني الترجوم ونقلها إلى لسان العبراني وذلك في يوم الاربعا تاسع شهر كانون الثاني سنة الف وثمان مايه وثمان وستين الموافق لسنة الف ،ثلثمايه وثمانيه وخمسين للمسيح وكاتبها احقر مخلوقات الله الفقير الى رحمة ربه من لا يستحق يسما انسان لا سيما باسم شماس ابن سباط المدي السرياني. ونقلت هذه النسخة السعيدة من السرياني والعبراني الى لسان العربي باجتهاد عظيم وتحرير صحيحا شافى من غير خلاف في النقل وشهد الله العظيم ما نالني من التعب على تحرير صحة كلام هذه التوراة وكتبت هذه التوراه في مدينة الماغوضة المحروسه من ايام الملك البار المؤمن الرابوك خلد الله ملكه وأجرى بالنصر والسعادة فلكه ، وامر باشا هذه النسخة السعيدة مما انعم الله عليه للشيخ ابي الفضائل شرف الدوله عيسى ابن سعيد المتطبب يومئذ بجزرة قبرص المحروسه وللاصله منسوبه من اهل بغداد نفعه الله فيها وعانه حفطظ ما يتليها ، والناسخ المسكين يسال من كل واقف عليها ونسخها ام قري فيها  ان يدعي له بكل الخير والمغفرة وكذلك للمهتم فيها وكل من وجد فيها شي من الغلط يسامح الناسخ الحقير ويصلحه كما يليق بالصحيح حسب قول بعضهم ، فنا وجدت عيبا فسد الخلايا، جل وعز من لا عيبا فيه وعلاه، والسبح لله دايما.</p>
+                                                    </quote>
+                                                </provenance>
+                                                <origin>
+                                                    <geo/>
+                                                    <origDate notBefore="" notAfter="">1358 CE</origDate>
+                                                </origin>
+                                            </history>
+                                            <additional>
+                                                <surrogates>
+                                                    <listBibl>
+                                                        <bibl>
+                                                            <title>Digital image online</title>
+                                                            <publisher>UCLA</publisher>
+                                                            <ptr target="https://sinaimanuscripts.library.ucla.edu/catalog/ark:%2F21198%2Fz16t1r0h"/>
+                                                        </bibl>
+                                                    </listBibl>
+                                                </surrogates>
+                                            </additional>
+                                        </msDesc>
+                                    </listBibl>
+                                </body>
+                            </text>
+                        </TEI>
