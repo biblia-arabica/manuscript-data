@@ -59,6 +59,7 @@
                                 <revisionDesc status="unpublished">
                                     <change who="#nfaqsh" when="2026-10-30"/>
                                     <change who="#nfaqsh" when="2026-11-13"/>
+                                    <change who="#nfaqsh" when="2026-12-09"/>
                                 </revisionDesc>
                             </teiHeader>
                             <text>
@@ -66,9 +67,9 @@
                                     <listBibl>
                                         <msDesc>
                                             <msIdentifier>
-                                                <country>مصر</country>
-                                                <settlement>دير القديسة كاترينة</settlement>
-                                                <repository>مكتبة دير طور سيناء</repository>
+                                                <country>Egypt</country>
+                                                <settlement>Sinai</settlement>
+                                                <repository>Saint Catherine Monastery</repository>
                                                 <collection>Arabic</collection>
                                                 <idno>7</idno>
                                                 <altIdentifier>
