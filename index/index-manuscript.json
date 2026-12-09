@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-09T08:53:11.889Z",
+  "generated": "2026-12-09T10:56:20.912Z",
   "type": "manuscript",
   "records": [
     {
@@ -8421,6 +8421,22 @@
         "Joshua"
       ],
       "file": "data/manuscripts/712.xml"
+    },
+    {
+      "id": "713",
+      "uri": "https://biblia-arabica.com/manuscript/713",
+      "headword": "Biblioteca Apostolica Vaticana 1",
+      "altNames": [
+        "Hebrew Bible/Old Testament",
+        "Genesis (Bereshit)",
+        "Exodus (Shemot)",
+        "Leviticus (Wayiqra)",
+        "Numbers (Bemidbar)",
+        "Deuteronomy (Devarim)",
+        "Prayer for the donors",
+        "Arabic titles of the five books"
+      ],
+      "file": "data/manuscripts/713.xml"
     }
   ]
 }
