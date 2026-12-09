@@ -60,6 +60,7 @@
                                     <change who="#hibrahim" when="2026-09-12">Converted from legacy BnF TEI manuscript description to the current Biblia Arabica MANO structure.</change>
                                     <change when="2026-06-01">Initial TEI manuscript description generated from supplied PDF.</change>
                                     <change who="#hibrahim" when="2026-11-10"/>
+                                    <change who="#hibrahim" when="2026-12-09"/>
                                 </revisionDesc>
                             </teiHeader>
                             <text>
@@ -75,7 +76,6 @@
                                                 <altIdentifier type="old">
                                                     <idno>Supplément arabe 3 bis</idno>
                                                 </altIdentifier>
-                                                <msName>Pentateuch</msName>
                                             </msIdentifier>
                                             <msContents>
                                                 <summary xml:lang="en">Pentateuch</summary>
