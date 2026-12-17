@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-09T10:56:20.912Z",
+  "generated": "2026-12-17T11:52:14.015Z",
   "type": "manuscript",
   "records": [
     {
@@ -7748,10 +7748,8 @@
     {
       "id": "645",
       "uri": "https://biblia-arabica.com/manuscript/645",
-      "headword": "Biblioteca Apostolica Vaticana Vaticani arabi 4",
-      "altNames": [
-        "[المزامير]"
-      ],
+      "headword": "Biblioteca Apostolica Vaticana 4",
+      "altNames": [],
       "file": "data/manuscripts/645.xml"
     },
     {
