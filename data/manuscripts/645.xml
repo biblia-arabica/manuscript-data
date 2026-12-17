@@ -58,6 +58,7 @@
                                 </fileDesc>
                                 <revisionDesc status="unpublished">
                                     <change who="#hibrahim" when="2026-11-13"/>
+                                    <change who="#hibrahim" when="2026-12-17"/>
                                 </revisionDesc>
                             </teiHeader>
                             <text>
@@ -68,21 +69,24 @@
                                                 <country>Vatican City</country>
                                                 <settlement>Vatican City</settlement>
                                                 <repository>Biblioteca Apostolica Vaticana</repository>
-                                                <collection>Vaticani arabi</collection>
-                                                <idno>Vaticani arabi 4</idno>
+                                                <collection>Vaticani arabi 4</collection>
+                                                <idno>4</idno>
                                                 <altIdentifier type="reconciled-physical-card">
                                                     <idno>vatican:51e8bc1fbd525af2a1685f13</idno>
                                                 </altIdentifier>
                                             </msIdentifier>
                                             <msContents>
-                                                <summary>Catalogue descriptions identify 1 biblical textual source record(s) among 1 identified content record(s). All item titles below preserve the source catalogue transcriptions. Units and folio ranges may overlap.</summary>
+                                                <summary>
+                                                    <p> Biblical text identified from title (Psalms) and Canticles.</p>
+                                                </summary>
                                                 <msItem xml:id="msitem-1">
-                                                    <title xml:lang="ar">[المزامير]</title>
                                                     <textLang mainLang="ar"/>
-                                                    <note>Biblical text identified from title (Psalms). Source record 280234. Association: description_of.</note>
                                                 </msItem>
                                             </msContents>
                                             <physDesc>
+                                                <ab type="codicological-definition">
+                                                    <objectType rend="vertical-rectangle" style="codex">Single manuscript</objectType>
+                                                </ab>
                                                 <objectDesc>
                                                     <supportDesc>
                                                         <support>
@@ -90,7 +94,7 @@
                                                             <note>Writing medium: iron-gall ink (Vatican source 280234).</note>
                                                         </support>
                                                         <extent>
-                                                            <measure unit="folio">104</measure>
+                                                            <measure unit="folio">103</measure>
                                                             <dimensions>
                                                                 <height unit="mm">185</height>
                                                                 <width unit="mm">122</width>
@@ -98,7 +102,7 @@
                                                         </extent>
                                                     </supportDesc>
                                                     <layoutDesc>
-                                                        <layout writtenLines="17" xml:id="layout-1">
+                                                        <layout writtenLines="16" xml:id="layout-1">
                                                             <dimensions type="written">
                                                                 <height unit="mm">135</height>
                                                                 <width unit="mm">75</width>
@@ -114,6 +118,15 @@
                                                 </origin>
                                             </history>
                                             <additional>
+                                                <surrogates>
+                                                    <listBibl>
+                                                        <bibl>
+                                                            <title>Digital image online</title>
+                                                            <publisher>Biblioteca Apostolica Vaticana</publisher>
+                                                            <ptr target="https://digi.vatlib.it/view/MSS_Vat.ar.4"/>
+                                                        </bibl>
+                                                    </listBibl>
+                                                </surrogates>
                                                 <listBibl>
                                                     <bibl xml:id="bib1">
                                                         <title>Vatican catalogue source 280234: [المزامير]</title>
