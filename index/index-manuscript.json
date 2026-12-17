@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-17T11:52:14.015Z",
+  "generated": "2026-12-17T15:02:00.411Z",
   "type": "manuscript",
   "records": [
     {
@@ -8435,6 +8435,17 @@
         "Arabic titles of the five books"
       ],
       "file": "data/manuscripts/713.xml"
+    },
+    {
+      "id": "714",
+      "uri": "https://biblia-arabica.com/manuscript/714",
+      "headword": "Biblioteca Apostolica Vaticana 2",
+      "altNames": [
+        "Hebrew Bible/Old Testament",
+        "Genesis (Bereshit)",
+        "Exodus (Shemot)"
+      ],
+      "file": "data/manuscripts/714.xml"
     }
   ]
 }
