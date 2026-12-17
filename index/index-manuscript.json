@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-17T15:02:00.411Z",
+  "generated": "2026-12-17T16:16:21.764Z",
   "type": "manuscript",
   "records": [
     {
@@ -8446,6 +8446,17 @@
         "Exodus (Shemot)"
       ],
       "file": "data/manuscripts/714.xml"
+    },
+    {
+      "id": "715",
+      "uri": "https://biblia-arabica.com/manuscript/715",
+      "headword": "Biblioteca Apostolica Vaticana 3",
+      "altNames": [
+        "Hebrew Bible/Old Testament",
+        "Leviticus (Wayiqra)",
+        "Numbers (Bemidbar)"
+      ],
+      "file": "data/manuscripts/715.xml"
     }
   ]
 }
