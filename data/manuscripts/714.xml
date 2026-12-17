@@ -1,0 +1,249 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="http://www.tei-c.org/release/xml/tei/custom/schema/relaxng/tei_ms.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<?xml-model href="http://www.tei-c.org/release/xml/tei/custom/schema/relaxng/tei_ms.rng" type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+    <teiHeader>
+        <fileDesc>
+            <titleStmt>
+                <title level="a" xml:lang="en">Vatican City, Biblioteca Apostolica Vaticana, copt 2</title>
+                <title level="m" xml:lang="en">Biblia Arabica: Critical edition and comprehensive digital inventory of Arabic Old Testament manuscripts and their paratexts</title>
+                <sponsor ref="https://www.uni-muenchen.de">
+                    <orgName>Ludwig Maximilian University of Munich</orgName> (<orgName xml:lang="de">Ludwig-Maximilians-Universität München</orgName>) </sponsor>
+                    <sponsor ref="http://www.naher-osten.uni-muenchen.de">
+                        <orgName>Institute of Near and Middle Eastern Studies</orgName> (<orgName xml:lang="de">Institut für den Nahen und Mittleren Osten</orgName>) </sponsor>
+                        <sponsor ref="https://www.uni-frankfurt.de/">
+                            <orgName>Goethe University Frankfurt</orgName> (<orgName xml:lang="de">Goethe-Universität Frankfurt</orgName>) </sponsor>
+                            <sponsor ref="https://www.fb06.uni-frankfurt.de/42495474/Profil">
+                                <orgName>Protestant Theology, Religious Studies</orgName> (<orgName xml:lang="de">Fachbereich Ev. Theologie, Religionswissenschaft</orgName>) </sponsor>
+                                <funder ref="https://badw.de/en/the-academy.html">
+                                    <orgName>Bavarian Academy of Sciences and Humanities</orgName> (<orgName xml:lang="de">Bayerische Akademie der Wissenschaften</orgName>) </funder>
+                                    <funder ref="https://www.adwmainz.de/startseite.html">
+                                        <orgName>Academy of Sciences and Literature in Mainz</orgName> (<orgName xml:lang="de">Akademie der Wissenschaften und der Literatur | Mainz</orgName>) </funder>
+                                        <principal ref="#rvollandt">Ronny Vollandt</principal>
+                                        <principal ref="#ngibson">Nathan Gibson</principal>
+                                        <editor xml:id="rvollandt" role="general" ref="https://www.naher-osten.uni-muenchen.de/personen/professoren/ronny_vollandt/index.html http://orcid.org/0000-0002-1702-2981 https://viaf.org/viaf/309581349">Ronny Vollandt</editor>
+                                        <editor xml:id="ngibson" role="general" ref="https://www.fb06.uni-frankfurt.de/137634647/Prof__Dr__Nathan_P__Gibson? http://orcid.org/0000-0003-0786-8075 https://viaf.org/viaf/59147905242279092527">Nathan P. Gibson</editor>
+                                        <editor xml:id="lgzella" role="contributor" ref="https://www.naher-osten.uni-muenchen.de/personen/doktoranden/lea_gzella_rasche/index.html http://viaf.org/viaf/2912176725960924980001">Lea Gzella</editor>
+                                        <editor xml:id="hibrahim" role="contributor" ref="http://viaf.org/viaf/156150565763506252798 https://orcid.org/0000-0002-1667-9973">Habib Ibrahim</editor>
+                                        <editor xml:id="mmoliere" role="contributor" ref="https://www.naher-osten.uni-muenchen.de/personen/wiss_ma/maximilian_de_moliere/index.html https://orcid.org/0000-0002-2168-8655 http://viaf.org/viaf/65156495392717561393">Maximilian de Molière</editor>
+                                        <editor xml:id="ptarras" role="contributor" ref="https://www.naher-osten.uni-muenchen.de/personen/wiss_ma/peter-tarras/index.html https://orcid.org/0009-0009-1776-3171 http://viaf.org/viaf/37173908292419952891">Peter Tarras</editor>
+                                        <editor xml:id="vzaki" role="contributor" ref="https://www.naher-osten.uni-muenchen.de/personen/wiss_ma/vevian_zaki1/index.html https://orcid.org/0000-0002-5211-390X http://viaf.org/viaf/16162982578386061324">Vevian Zaki</editor>
+                                        <editor xml:id="ffrigo" role="contributor" ref="https://www.naher-osten.uni-muenchen.de/personen/doktorierende/filippo_frigo/index.html">Filippo Frigo</editor>
+                                        <editor xml:id="gdib" role="contributor" ref="">Georges Dib</editor>
+                                        <editor xml:id="nfaqsh" role="contributor" ref="">Nour Faqsh</editor>
+                                        <editor xml:id="nibrahimi" role="contributor" ref="https://www.naher-osten.uni-muenchen.de/personen/hilfskraefte/nargez_ibrahimi/index.html">Nargez Ibrahimi</editor>
+                                        <editor xml:id="tjuen" role="contributor" ref="">Teresa Juen</editor>
+                                        <editor xml:id="aradke" role="contributor" ref="">Antonia Radke</editor>
+                                        <editor xml:id="jthalmann" role="contributor" ref="https://www.naher-osten.uni-muenchen.de/personen/hilfskraefte/thalmann1/index.html">Jessica Thalmann</editor>
+                                        <editor xml:id="dzaynali" role="contributor" ref="">Darius Zaynali</editor>
+                                        <respStmt>
+                                            <resp>Srophé app design and development by</resp>
+                                            <name type="person" ref="http://syriaca.org/documentation/editors.xml#wsalesky">Winona Salesky</name>
+                                        </respStmt>
+                                    </titleStmt>
+                                    <publicationStmt>
+                                        <authority>
+                                            <ref target="https://biblia-arabica.com/">Biblia Arabica: Critical edition and comprehensive digital inventory of Arabic Old Testament manuscripts and their paratexts</ref>
+                                        </authority>
+                                        <idno type="URI">https://biblia-arabica.com/manuscript/714</idno>
+                                        <availability>
+                                            <licence target="http://creativecommons.org/licenses/by/3.0/">
+                                                <p>Distributed under a Creative Commons Attribution 4.0 International (CC BY 4.0) License.</p>
+                                            </licence>
+                                        </availability>
+                                    </publicationStmt>
+                                    <sourceDesc>
+                                        <p>Born digital.</p>
+                                    </sourceDesc>
+                                </fileDesc>
+                                <revisionDesc status="unpublished">
+                                    <change who="#nfaqsh" when="2026-12-17"/>
+                                </revisionDesc>
+                            </teiHeader>
+                            <text>
+                                <body>
+                                    <listBibl>
+                                        <msDesc>
+                                            <msIdentifier>
+                                                <country>Vatican City</country>
+                                                <settlement>Vatican City</settlement>
+                                                <repository>Biblioteca Apostolica Vaticana</repository>
+                                                <collection>Vaticani copti 2</collection>
+                                                <idno>2</idno>
+                                            </msIdentifier>
+                                            <msContents>
+                                                <summary xml:lang="ar">
+                                                    <p>Coptic manuscript containing the Books of Genesis and Exodus, with Arabic inscriptions and later Arabic additions. </p>
+                                                    <p>The Book of Genesis begins with a title in Coptic and Arabic, identifying it as the first book of the five books of Moses.</p>
+                                                    <p>The Book of Exodus begins on folio 86 with a title identifying it as the second book of Moses the Prophet.</p>
+                                                    <p>Folio 159 contains a later Arabic addition relating to the account of the construction of the Tabernacle (Exodus 38:24–31). This text does not correspond to the Arabic text in the main body of the manuscript.</p>
+                                                </summary>
+                                                <msItem xml:id="msitem-1">
+                                                    <title ref="https://biblia-arabica.com/work/84">Hebrew Bible/Old Testament</title>
+                                                </msItem>
+                                                <msItem xml:id="msitem-2">
+                                                    <title ref="https://biblia-arabica.com/work/1">Genesis (Bereshit)</title>
+                                                    <textLang mainLang="ar"/>
+                                                    <incipit>
+                                                        <locus from="1" to="85 v"/>
+                                                    </incipit>
+                                                </msItem>
+                                                <msItem xml:id="msitem-3">
+                                                    <title ref="https://biblia-arabica.com/work/2">Exodus (Shemot)</title>
+                                                    <incipit>
+                                                        <locus from="86" to="185 r"/>
+                                                    </incipit>
+                                                </msItem>
+                                            </msContents>
+                                            <physDesc>
+                                                <ab type="codicological-definition">
+                                                    <objectType rend="vertical-rectangle" style="codex">Single manuscript</objectType>
+                                                </ab>
+                                                <objectDesc>
+                                                    <supportDesc>
+                                                        <support>
+                                                            <note xml:lang="ar"/>
+                                                        </support>
+                                                        <extent>
+                                                            <measure unit="folio">II + 159</measure>
+                                                            <dimensions>
+                                                                <height unit="mm">382</height>
+                                                                <width unit="mm">270</width>
+                                                            </dimensions>
+                                                        </extent>
+                                                    </supportDesc>
+                                                </objectDesc>
+                                                <handDesc>
+                                                    <summary>
+                                                        <p>The manuscript is decorated with ink drawings and coloured ornaments marking the beginnings of the biblical books and selected sections.</p>
+                                                        <p/>
+                                                        <p>A cross drawn in ink appears on folio IIv, accompanied by gilded spots and an inscription.</p>
+                                                        <p>An ink drawing decorates the beginning of the Book of Genesis.</p>
+                                                        <p>Coloured ornaments distinguish the beginnings of the biblical books.</p>
+                                                        <p>Special decorations appear at:</p>
+                                                        <p>The Song of Moses (Exodus 15:1), on folio 112v.</p>
+                                                        <p>The construction of the Tabernacle (Exodus 25:1), on folio 130.</p>
+                                                        <p>The section concerning the construction of the Tabernacle is preceded by a title in both Coptic and Arabic</p>
+                                                    </summary>
+                                                </handDesc>
+                                                <additions>
+                                                    <list>
+                                                        <item xml:id="addition-1">
+                                                            <objectType>Certificates of endowment</objectType>
+                                                            <locus from="158 v"/>
+                                                            <quote type="transcription" xml:lang="ar">
+                                                                <p>“God is the Saviour.</p>
+                                                                <p>This is a perpetual endowment and an eternal vow for the Church of Our Lady, the Blessed Virgin Mary, in the great quarter of Zuwaylah. Whoever removes this book from the church treasury shall be judged by the Lord, to whom be praise.</p>
+                                                                <p>This is the work of the deceased Gabriel, son of Panus, so that it may be read whenever necessary.</p>
+                                                                <p>Beware, and beware again, of transgression. May blessing descend upon the obedient sons.</p>
+                                                                <p>Thanks be to God, always and forever.</p>
+                                                                <p>Written on the twenty-third day of the blessed month of Misri, in the year 1302 (= 20 August 1586).”</p>
+                                                            </quote>
+                                                        </item>
+                                                        <item xml:id="addition-2">
+                                                            <objectType>Ownership statements</objectType>
+                                                            <locus from="1"/>
+                                                            <quote type="transcription">
+                                                                <p>Girolamo Vecchietti, 1594:</p>
+                                                                <p>“Brought from Egypt by me, Girolamo Vecchietti, in the year 1594.”</p>
+                                                                <p>Cardinal Cinzio Passeri-Aldobrandini:</p>
+                                                                <p>A note referring to the Most Illustrious Lord Cardinal of San Giorgio (Cinzio Passeri-Aldobrandini, Cardinal of San Giorgio in Velabro, from 25 October 1593 to 1 June 1605; died on 1 January 1610).</p>
+                                                                <p>Donation to the Vatican Library, 1614:</p>
+                                                                <p>Written in the hand of Alessandro Rainaldi, Prefect of the Library:</p>
+                                                                <p>“Giovanni Battista Raimondi donated [this manuscript] to the Vatican Library by testament in the year 1614.”</p>
+                                                                <p>Other notes:</p>
+                                                                <p>The words “Genesis” and “Exodus” are recorded, together with four old cancellation marks and the number 1.</p>
+                                                                <p>Seal:</p>
+                                                                <p>A seal, appearing four times on folio 1 without ink, displays five floral motifs and the name Girolamo Vecchietti.</p>
+                                                            </quote>
+                                                        </item>
+                                                        <item xml:id="addition-3">
+                                                            <objectType>Note</objectType>
+                                                            <locus from="158"/>
+                                                            <quote type="transcription">
+                                                                <p>“By the merciful God. Amen, amen, amen.”</p>
+                                                                <p>The subscription reads:</p>
+                                                                <p>“Through Your mercies, my God, remember me. I am Your servant, a poor sinner, Gabriel the monk. May I be remembered in Your kingdom, for Your mercy endures forever and ever. Amen.”</p>
+                                                                <p/>
+                                                                <p>Note by Matthew, Patriarch of Alexandria (f. II)</p>
+                                                                <p>“I, the poor Matthew, servant of Jesus Christ and minister of the See of Saint Mark, have examined this holy book and found certain errors in the Coptic text, introduced by the scribe. Perhaps the scribe did not review the text after copying it. This is my opinion concerning this holy exemplar. The errors found in it are few, but it is necessary to collate it with another, more accurate exemplar. Let whoever undertakes this task do so with great care. May God reward whoever takes care of it for his labour. Amen. So be it.</p>
+                                                                <p>Written on the third day of the month of Kiahk, in the year 1115 of the Holy Martyrs (= 30 November 1398).</p>
+                                                                <p>May God forgive us through the blessing of their prayers. Amen.”</p>
+                                                            </quote>
+                                                        </item>
+                                                        <item xml:id="addition-4">
+                                                            <objectType>Colophon</objectType>
+                                                            <locus from="85 v"/>
+                                                            <quote type="transcription">
+                                                                <p>The scribe's subscriptions are found on folio 85v.</p>
+                                                                <p>The text mentions the name of the monk Gabriel and asks readers to remember him in their prayers. He describes himself as a poor and sinful servant.</p>
+                                                                <p>Scribe: Gabriel Religious status: Monk Additional identification: Gabriel, son of Panus, according to the endowment document preserved in the manuscript.</p>
+                                                                <p>The available description does not provide a confirmed date for the copying of the manuscript itself.</p>
+                                                            </quote>
+                                                        </item>
+                                                        <item xml:id="addition-5">
+                                                            <objectType>Certificates of endowment</objectType>
+                                                            <locus from="185 v"/>
+                                                            <quote type="transcription">
+                                                                <p>20 August 1586 </p>
+                                                                <p>An endowment document concerning the Church of the Blessed Virgin Mary in Zuwaylah, Cairo.</p>
+                                                                <p>The document states that the book was the work of Gabriel, son of Panus, and that it was placed in the church to be read whenever necessary. It also warns against removing it from the church treasury.</p>
+                                                            </quote>
+                                                        </item>
+                                                        <item xml:id="addition-6">
+                                                            <objectType>Ownership statements</objectType>
+                                                            <locus from="1"/>
+                                                            <quote type="transcription">
+                                                                <p>An Italian ownership note written by Girolamo Vecchietti:</p>
+                                                                <p>“Brought from Egypt by me, Girolamo Vecchietti, in the year 1594.”</p>
+                                                                <p>After 1593</p>
+                                                                <p>A note refers to Cardinal Cinzio Passeri-Aldobrandini, known as the Cardinal of San Giorgio.</p>
+                                                            </quote>
+                                                        </item>
+                                                        <item xml:id="addition-7">
+                                                            <objectType>Contract – Donation</objectType>
+                                                            <locus from="1"/>
+                                                            <quote type="transcription">
+                                                                <p>A note written in the hand of Alessandro Rainaldi:</p>
+                                                                <p>“Giovanni Battista Raimondi donated this manuscript to the Vatican Library by testament in the year 1614.”</p>
+                                                            </quote>
+                                                        </item>
+                                                        <item xml:id="addition-8">
+                                                            <objectType>Reader’s formula</objectType>
+                                                            <locus from="2"/>
+                                                            <quote type="transcription">
+                                                                <p>A note by Matthew, Coptic Patriarch of Alexandria. 30 November 1398</p>
+                                                                <p>He states that he examined the manuscript and identified several errors in the Coptic text. He recommends collating it with another, more accurate exemplar.</p>
+                                                                <p>The date given is the third day of the month of Kiahk, in the year 1115 of the Martyrs.</p>
+                                                            </quote>
+                                                        </item>
+                                                    </list>
+                                                </additions>
+                                                <bindingDesc>
+                                                    <binding>
+                                                        <decoNote>
+                                                            <material>Leather</material>
+                                                            <note>
+                                                                <p>The manuscript has a red leather binding. Its spine bears the number 2 stamped in gold, together with the mountain and stars emblem of the Albani family, associated with Pope Clement XI, as well as the coat of arms of Cardinal Benedetto Pamfili, Librarian of the Vatican Library.</p>
+                                                            </note>
+                                                        </decoNote>
+                                                        <condition key="good"/>
+                                                    </binding>
+                                                </bindingDesc>
+                                            </physDesc>
+                                            <additional>
+                                                <surrogates>
+                                                    <listBibl>
+                                                        <bibl>
+                                                            <title>Digital image online</title>
+                                                            <publisher>Biblioteca Apostolica Vaticana</publisher>
+                                                            <ptr target="https://digi.vatlib.it/view/MSS_Vat.copt.2"/>
+                                                        </bibl>
+                                                    </listBibl>
+                                                </surrogates>
+                                            </additional>
+                                        </msDesc>
+                                    </listBibl>
+                                </body>
+                            </text>
+                        </TEI>
