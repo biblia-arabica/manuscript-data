@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-17T16:16:21.764Z",
+  "generated": "2026-12-29T13:58:23.796Z",
   "type": "manuscript",
   "records": [
     {
@@ -8457,6 +8457,17 @@
         "Numbers (Bemidbar)"
       ],
       "file": "data/manuscripts/715.xml"
+    },
+    {
+      "id": "716",
+      "uri": "https://biblia-arabica.com/manuscript/716",
+      "headword": "Biblioteca Apostolica Vaticana 4",
+      "altNames": [
+        "Other",
+        "Absolution of a Woman after Childbirth",
+        "Order of Baptism, with the Rite of Chrismation and the Loosening of the Girdle"
+      ],
+      "file": "data/manuscripts/716.xml"
     }
   ]
 }
