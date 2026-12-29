@@ -1,0 +1,174 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="http://www.tei-c.org/release/xml/tei/custom/schema/relaxng/tei_ms.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<?xml-model href="http://www.tei-c.org/release/xml/tei/custom/schema/relaxng/tei_ms.rng" type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+    <teiHeader>
+        <fileDesc>
+            <titleStmt>
+                <title level="a" xml:lang="en">Vatican City, Biblioteca Apostolica Vaticana, copt 4</title>
+                <title level="m" xml:lang="en">Biblia Arabica: Critical edition and comprehensive digital inventory of Arabic Old Testament manuscripts and their paratexts</title>
+                <sponsor ref="https://www.uni-muenchen.de">
+                    <orgName>Ludwig Maximilian University of Munich</orgName> (<orgName xml:lang="de">Ludwig-Maximilians-Universität München</orgName>) </sponsor>
+                    <sponsor ref="http://www.naher-osten.uni-muenchen.de">
+                        <orgName>Institute of Near and Middle Eastern Studies</orgName> (<orgName xml:lang="de">Institut für den Nahen und Mittleren Osten</orgName>) </sponsor>
+                        <sponsor ref="https://www.uni-frankfurt.de/">
+                            <orgName>Goethe University Frankfurt</orgName> (<orgName xml:lang="de">Goethe-Universität Frankfurt</orgName>) </sponsor>
+                            <sponsor ref="https://www.fb06.uni-frankfurt.de/42495474/Profil">
+                                <orgName>Protestant Theology, Religious Studies</orgName> (<orgName xml:lang="de">Fachbereich Ev. Theologie, Religionswissenschaft</orgName>) </sponsor>
+                                <funder ref="https://badw.de/en/the-academy.html">
+                                    <orgName>Bavarian Academy of Sciences and Humanities</orgName> (<orgName xml:lang="de">Bayerische Akademie der Wissenschaften</orgName>) </funder>
+                                    <funder ref="https://www.adwmainz.de/startseite.html">
+                                        <orgName>Academy of Sciences and Literature in Mainz</orgName> (<orgName xml:lang="de">Akademie der Wissenschaften und der Literatur | Mainz</orgName>) </funder>
+                                        <principal ref="#rvollandt">Ronny Vollandt</principal>
+                                        <principal ref="#ngibson">Nathan Gibson</principal>
+                                        <editor xml:id="rvollandt" role="general" ref="https://www.naher-osten.uni-muenchen.de/personen/professoren/ronny_vollandt/index.html http://orcid.org/0000-0002-1702-2981 https://viaf.org/viaf/309581349">Ronny Vollandt</editor>
+                                        <editor xml:id="ngibson" role="general" ref="https://www.fb06.uni-frankfurt.de/137634647/Prof__Dr__Nathan_P__Gibson? http://orcid.org/0000-0003-0786-8075 https://viaf.org/viaf/59147905242279092527">Nathan P. Gibson</editor>
+                                        <editor xml:id="lgzella" role="contributor" ref="https://www.naher-osten.uni-muenchen.de/personen/doktoranden/lea_gzella_rasche/index.html http://viaf.org/viaf/2912176725960924980001">Lea Gzella</editor>
+                                        <editor xml:id="hibrahim" role="contributor" ref="http://viaf.org/viaf/156150565763506252798 https://orcid.org/0000-0002-1667-9973">Habib Ibrahim</editor>
+                                        <editor xml:id="mmoliere" role="contributor" ref="https://www.naher-osten.uni-muenchen.de/personen/wiss_ma/maximilian_de_moliere/index.html https://orcid.org/0000-0002-2168-8655 http://viaf.org/viaf/65156495392717561393">Maximilian de Molière</editor>
+                                        <editor xml:id="ptarras" role="contributor" ref="https://www.naher-osten.uni-muenchen.de/personen/wiss_ma/peter-tarras/index.html https://orcid.org/0009-0009-1776-3171 http://viaf.org/viaf/37173908292419952891">Peter Tarras</editor>
+                                        <editor xml:id="vzaki" role="contributor" ref="https://www.naher-osten.uni-muenchen.de/personen/wiss_ma/vevian_zaki1/index.html https://orcid.org/0000-0002-5211-390X http://viaf.org/viaf/16162982578386061324">Vevian Zaki</editor>
+                                        <editor xml:id="ffrigo" role="contributor" ref="https://www.naher-osten.uni-muenchen.de/personen/doktorierende/filippo_frigo/index.html">Filippo Frigo</editor>
+                                        <editor xml:id="gdib" role="contributor" ref="">Georges Dib</editor>
+                                        <editor xml:id="nfaqsh" role="contributor" ref="">Nour Faqsh</editor>
+                                        <editor xml:id="nibrahimi" role="contributor" ref="https://www.naher-osten.uni-muenchen.de/personen/hilfskraefte/nargez_ibrahimi/index.html">Nargez Ibrahimi</editor>
+                                        <editor xml:id="tjuen" role="contributor" ref="">Teresa Juen</editor>
+                                        <editor xml:id="aradke" role="contributor" ref="">Antonia Radke</editor>
+                                        <editor xml:id="jthalmann" role="contributor" ref="https://www.naher-osten.uni-muenchen.de/personen/hilfskraefte/thalmann1/index.html">Jessica Thalmann</editor>
+                                        <editor xml:id="dzaynali" role="contributor" ref="">Darius Zaynali</editor>
+                                        <respStmt>
+                                            <resp>Srophé app design and development by</resp>
+                                            <name type="person" ref="http://syriaca.org/documentation/editors.xml#wsalesky">Winona Salesky</name>
+                                        </respStmt>
+                                    </titleStmt>
+                                    <publicationStmt>
+                                        <authority>
+                                            <ref target="https://biblia-arabica.com/">Biblia Arabica: Critical edition and comprehensive digital inventory of Arabic Old Testament manuscripts and their paratexts</ref>
+                                        </authority>
+                                        <idno type="URI">https://biblia-arabica.com/manuscript/716</idno>
+                                        <availability>
+                                            <licence target="http://creativecommons.org/licenses/by/3.0/">
+                                                <p>Distributed under a Creative Commons Attribution 4.0 International (CC BY 4.0) License.</p>
+                                            </licence>
+                                        </availability>
+                                    </publicationStmt>
+                                    <sourceDesc>
+                                        <p>Born digital.</p>
+                                    </sourceDesc>
+                                </fileDesc>
+                                <revisionDesc status="unpublished">
+                                    <change who="#nfaqsh" when="2026-12-29"/>
+                                </revisionDesc>
+                            </teiHeader>
+                            <text>
+                                <body>
+                                    <listBibl>
+                                        <msDesc>
+                                            <msIdentifier>
+                                                <country>Vatican City</country>
+                                                <settlement>Vatican City</settlement>
+                                                <repository>Biblioteca Apostolica Vaticana</repository>
+                                                <collection>Vaticani copti 3</collection>
+                                                <idno>4</idno>
+                                            </msIdentifier>
+                                            <msContents>
+                                                <summary>
+                                                    <p>Rites of postpartum absolution, baptism, chrismation, and loosening of the girdle.</p>
+                                                    <p>The texts are in both Bohairic Coptic and Arabic</p>
+                                                </summary>
+                                                <msItem xml:id="msitem-2">
+                                                    <title ref="https://biblia-arabica.com/work/88">Other</title>
+                                                    <title>Absolution of a Woman after Childbirth</title>
+                                                    <incipit>
+                                                        <locus from="3" to="15 v"/>
+                                                    </incipit>
+                                                </msItem>
+                                                <msItem xml:id="msitem-3">
+                                                    <locus from="16" to="93 v"/>
+                                                    <title>Order of Baptism, with the Rite of Chrismation and the Loosening of the Girdle</title>
+                                                    <note>
+                                                        <p>This section contains the order of baptism, together with the rite of the sacrament of chrismation and the loosening of the girdle.</p>
+                                                        <p>It corresponds to the following sections of Vat. copt. 50:</p>
+                                                        <p>ff. 27v–49;</p>
+                                                        <p>ff. 14v–26v;</p>
+                                                        <p>ff. 49–85v.</p>
+                                                        <p>Folios 20v and 21 contain a complete prayer, beginning with the words cJjnhR ... niOYAl JuuuiAYAnrq, inserted in its proper place. A marginal note in Vat. copt. 50, f. 19, indicates that this prayer should be supplied (see Catalogus, vol. I, p. 330, lines 11–15).</p>
+                                                        <p>On ff. 37–48v, Tuki copied the rubric, readings and prayers from the liturgy for several persons, despite the omission of the corresponding rubric in Vat. copt. 50, f. 49. The readings include passages from Titus, 1 John, Acts, Psalms and John. Marginal notes indicate the recitation of the prayers noc rrrE+vrtcjucic, noc lT€rtrtOY’ r t - and nipEqTA^tfo.</p>
+                                                        <p>He also copied in full the Bohairic and Arabic rubric concerning the reading of seven prayers from Vat. copt. 50, ff. 14v–26v (see Catalogus, vol. I, p. 329). These leaves had previously been left in the middle of the manuscript. This section is followed by the prayer for the catechumens (Vat. copt. 50, ff. 49–50).</p>
+                                                    </note>
+                                                </msItem>
+                                            </msContents>
+                                            <physDesc>
+                                                <objectDesc>
+                                                    <supportDesc>
+                                                        <support>
+                                                            <material>Paper</material>
+                                                        </support>
+                                                        <extent>
+                                                            <measure unit="folio">98 folios</measure>
+                                                            <dimensions>
+                                                                <height unit="mm">204</height>
+                                                                <width unit="mm">130</width>
+                                                            </dimensions>
+                                                        </extent>
+                                                    </supportDesc>
+                                                </objectDesc>
+                                                <handDesc>
+                                                    <summary>
+                                                        <p>The manuscript displays the handwriting of Raphael Tuki in his somewhat advanced age. The script is characterised by broader and thicker pen strokes, and the lines occasionally rise slightly towards the outer margin.</p>
+                                                    </summary>
+                                                </handDesc>
+                                                <additions>
+                                                    <list>
+                                                        <item xml:id="addition-1">
+                                                            <objectType>Colophon</objectType>
+                                                            <locus from="93v"/>
+                                                            <quote type="transcription">
+                                                                <p>On folio 93v, the colophon reads:</p>
+                                                                <p>“Completed on 29 Nisan in the year of Christ 1754.”</p>
+                                                            </quote>
+                                                        </item>
+                                                        <item xml:id="addition-2">
+                                                            <objectType>Stamps</objectType>
+                                                            <note>
+                                                                <p>The seal of the Sacred Congregation for the Propagation of the Faith (Sacra Congregatio de Propaganda Fide) appears on folios 3, 38 and 93v.</p>
+                                                            </note>
+                                                        </item>
+                                                        <item xml:id="addition-3">
+                                                            <objectType>Observations</objectType>
+                                                            <note>
+                                                                <p>An examination of the manuscripts copied by Raphael Tuki reveals that he did not always reproduce his exemplar literally, for various reasons.</p>
+                                                                <p>Examples include:</p>
+                                                                <p>The final part of the prayer beginning noc ... niOYCAYpoc (f. 15v), compared with f. 10v and Vat. copt. 50, ff. 13 and 8.</p>
+                                                                <p>The words kai H x A P lc (f. 59), which are absent from Vat. copt. 50, f. 58.</p>
+                                                                <p>The word ^(;oYA.fi (f. 63), which is absent from Vat. copt. 50, f. 60v.</p>
+                                                                <p>The formula oi 1 £, meaning “May He grant his soul rest”, following the name As-Safi ibn al-'Assal in Vat. copt. 50, f. 77v. This formula was omitted by Tuki on f. 83v.</p>
+                                                                <p>Various minor changes in the transcription of Greek words occur throughout the manuscript.</p>
+                                                            </note>
+                                                        </item>
+                                                        <item xml:id="addition-4">
+                                                            <objectType>Note</objectType>
+                                                            <quote type="transcription">
+                                                                <p>Inscriptions and Catalogue Notes</p>
+                                                                <p>The following inscriptions appear on folio 1:</p>
+                                                                <p>“44. Gopht.”</p>
+                                                                <p>Below it: “MSS. COPTI DI MONSIO. TUKI. NUM. LVII.”</p>
+                                                                <p>“Alumnus di Prop. Fide.”</p>
+                                                                <p>The shelfmark J-II-4 is written on a label attached to the upper inner front board.</p>
+                                                            </quote>
+                                                        </item>
+                                                    </list>
+                                                </additions>
+                                                <bindingDesc>
+                                                    <binding>
+                                                        <decoNote>
+                                                            <material>Parchment</material>
+                                                        </decoNote>
+                                                    </binding>
+                                                </bindingDesc>
+                                            </physDesc>
+                                        </msDesc>
+                                    </listBibl>
+                                </body>
+                            </text>
+                        </TEI>
